@@ -1,6 +1,6 @@
 cask "mojo-pulse" do
-  version "2.5.0"
-  sha256 "f7401e80e11971ac45029b53d6398c330fc8c1c39755de9d0b8a6e32d4afa19c"
+  version "2.5.1"
+  sha256 "810836d9535e0a3292d7c09f6715edb28a8448e4edbd7900758b2084b4cb09a7"
 
   url "https://github.com/NativeMojo/mojo-pulse/releases/download/v#{version}/MojoPulse-#{version}.dmg"
   name "Mojo Pulse"
